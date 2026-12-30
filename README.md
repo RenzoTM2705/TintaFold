@@ -1,0 +1,105 @@
+# TintaFold
+
+[Español](#español) · [English](#english)
+
+## Español
+
+Colores, iconos, estados, etiquetas y notas para tus carpetas de Windows 11. Es gratis, funciona sin conexión y todo queda en tu PC.
+
+**[Descargar TintaFold](https://github.com/RenzoTM2705/TintaFold/releases)** · Versión de prueba: [ayuda a probarla](PRUEBAS.md) o [cuenta un problema](https://github.com/RenzoTM2705/TintaFold/issues).
+
+### Instalar
+Necesitas Windows 11 de 64 bits. No hacen falta permisos de administrador.
+
+- **Instalador** (`TintaFold_1.0.0_x64-setup.exe`): lo recomendado. Añade TintaFold al clic derecho.
+- **Portable** (`TintaFold_1.0.0_x64-portable.zip`): extrae todo el ZIP en una carpeta y abre `tintafold.exe`. No cambia nada de Windows salvo que lo actives en Ajustes.
+
+**Windows puede avisar al abrirlo**, porque TintaFold no tiene firma digital. Si confías en el archivo, elige «Más información» y después «Ejecutar de todas formas». Para comprobar que nadie lo ha cambiado, compara su huella con la publicada en `TintaFold_1.0.0_SHA256.txt`:
+
+```powershell
+Get-FileHash .\TintaFold_1.0.0_x64-setup.exe
+```
+
+Si tienes activado el Control inteligente de aplicaciones, Windows puede bloquear TintaFold sin darte opción. No te recomendamos desactivarlo solo por TintaFold.
+
+### Usar
+1. Pulsa «Añadir carpeta», o haz clic derecho en una carpeta, «Mostrar más opciones», TintaFold.
+2. Elige un color, un símbolo o tu propio icono (ICO o PNG). Se ve al momento en el Explorador.
+3. Ponle estado, prioridad, etiquetas o una nota.
+
+- **Varias a la vez:** selecciónalas con Ctrl o Mayús.
+- **Volver atrás:** «Restaurar icono original» deja la carpeta como estaba antes de TintaFold.
+- **Tus archivos no se tocan.** Para el icono, Windows usa un archivo oculto (`desktop.ini`) dentro de la carpeta. Lo demás se guarda fuera de ella.
+- **Al cerrar la ventana**, TintaFold queda junto al reloj. Para salir del todo: clic derecho en su icono, «Salir». Se cambia en Ajustes.
+
+### Copia de seguridad
+En Ajustes, «Guardar una copia» crea un archivo con tu lista, estados, etiquetas, notas, iconos y ajustes. **No incluye los archivos de tus carpetas.** El archivo no está cifrado: guárdalo donde guardarías tus notas.
+
+«Restaurar una copia» sustituye lo que haya en TintaFold y vuelve a poner los iconos. Antes guarda lo actual, para que puedas recuperarlo con «Restaurar una automática». Si alguna carpeta está ahora en otro sitio, TintaFold te deja indicar dónde.
+
+### Límites
+- TintaFold aparece en «Mostrar más opciones», no en el primer menú: Windows reserva ese lugar a programas firmados.
+- El menú de la portable admite hasta 15 carpetas a la vez y muestra los 15 primeros estados. Desde la ventana no hay ese límite.
+- Un icono personalizado sustituye la vista previa del contenido de la carpeta.
+- No se pueden personalizar discos completos ni carpetas de Windows o de programas.
+- Si mueves una carpeta a otro disco, indica a TintaFold dónde está.
+- Para que el icono se vea en otra PC, activa antes «Guardar el icono dentro de cada carpeta».
+
+### Actualizar
+- **Instalador:** abre el nuevo; conserva tus datos.
+- **Portable:** sal de TintaFold y sustituye `tintafold.exe`. No borres `portable.txt` ni la carpeta `data`.
+
+### Quitar TintaFold
+- **Instalado:** Configuración de Windows, Aplicaciones, Aplicaciones instaladas, TintaFold, Desinstalar. Te pregunta si quieres devolver los iconos originales.
+- **Portable:** restaura los iconos que no quieras conservar, desactiva en Ajustes el menú y el inicio con Windows, sal y borra la carpeta.
+
+## English
+
+Colors, icons, statuses, tags and notes for your Windows 11 folders. It is free, works offline and keeps everything on your PC.
+
+**[Download TintaFold](https://github.com/RenzoTM2705/TintaFold/releases)** · Test version: [help test it](PRUEBAS.md#english) or [report a problem](https://github.com/RenzoTM2705/TintaFold/issues).
+
+### Install
+You need 64-bit Windows 11. Administrator rights are not required.
+
+- **Installer** (`TintaFold_1.0.0_x64-setup.exe`): recommended. Adds TintaFold to the right-click menu.
+- **Portable** (`TintaFold_1.0.0_x64-portable.zip`): extract the whole ZIP into a folder and open `tintafold.exe`. It changes nothing in Windows unless you turn that on in Settings.
+
+**Windows may warn you when you open it**, because TintaFold has no digital signature. If you trust the file, choose "More info" and then "Run anyway". To check that nobody has changed it, compare its hash with the one published in `TintaFold_1.0.0_SHA256.txt`:
+
+```powershell
+Get-FileHash .\TintaFold_1.0.0_x64-setup.exe
+```
+
+If Smart App Control is on, Windows may block TintaFold without giving you a choice. We do not recommend turning it off just for TintaFold.
+
+### Use
+1. Click "Add folder", or right-click a folder, "Show more options", TintaFold.
+2. Choose a color, a symbol or your own icon (ICO or PNG). File Explorer shows it right away.
+3. Give it a status, priority, tags or a note.
+
+- **Several at once:** select them with Ctrl or Shift.
+- **Going back:** "Restore original icon" leaves the folder as it was before TintaFold.
+- **Your files are not touched.** For the icon, Windows uses a hidden file (`desktop.ini`) inside the folder. Everything else is stored outside it.
+- **When you close the window**, TintaFold stays next to the clock. To quit completely, right-click its icon and choose "Quit". You can change this in Settings.
+
+### Backup
+In Settings, "Save a backup" creates a file with your list, statuses, tags, notes, icons and settings. **It does not include the files in your folders.** The file is not encrypted: keep it where you would keep your notes.
+
+"Restore a backup" replaces what is in TintaFold and puts the icons back. It first saves what you have now, so you can get it back with "Restore an automatic one". If a folder is somewhere else now, TintaFold lets you show where it is.
+
+### Limits
+- TintaFold appears under "Show more options", not in the first menu: Windows reserves that place for signed programs.
+- The portable version's menu supports up to 15 folders at once and shows the first 15 statuses. The window has no such limit.
+- A custom icon replaces the preview of the folder's contents.
+- Whole drives and Windows or program folders cannot be customized.
+- If you move a folder to another drive, show TintaFold where it is.
+- For the icon to show on another PC, first turn on "Save the icon inside each folder".
+
+### Update
+- **Installer:** open the new one; it keeps your data.
+- **Portable:** quit TintaFold and replace `tintafold.exe`. Do not delete `portable.txt` or the `data` folder.
+
+### Remove TintaFold
+- **Installed:** Windows Settings, Apps, Installed apps, TintaFold, Uninstall. It asks whether to put the original icons back.
+- **Portable:** restore any icons you do not want to keep, turn off the menu and starting with Windows in Settings, quit and delete the folder.
