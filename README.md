@@ -11,13 +11,13 @@ Colores, iconos, estados, etiquetas y notas para tus carpetas de Windows 11. Es 
 ### Instalar
 Necesitas Windows 11 de 64 bits. No hacen falta permisos de administrador.
 
-- **Instalador** (`TintaFold_1.0.1_x64-setup.exe`): lo recomendado. Añade TintaFold al clic derecho.
-- **Portable** (`TintaFold_1.0.1_x64-portable.zip`): extrae todo el ZIP en una carpeta y abre `tintafold.exe`. No cambia nada de Windows salvo que lo actives en Ajustes.
+- **Instalador** (`TintaFold_1.1.0_x64-setup.exe`): lo recomendado. Añade TintaFold al clic derecho.
+- **Portable** (`TintaFold_1.1.0_x64-portable.zip`): extrae todo el ZIP en una carpeta y abre `tintafold.exe`. No cambia nada de Windows salvo que lo actives en Ajustes.
 
-**Windows puede avisar al abrirlo**, porque TintaFold no tiene firma digital. Si confías en el archivo, elige «Más información» y después «Ejecutar de todas formas». Para comprobar que nadie lo ha cambiado, compara su huella con la publicada en `TintaFold_1.0.1_SHA256.txt`:
+**Windows puede avisar al abrirlo**, porque TintaFold no tiene firma digital. Si confías en el archivo, elige «Más información» y después «Ejecutar de todas formas». Para comprobar que nadie lo ha cambiado, compara su huella con la publicada en `TintaFold_1.1.0_SHA256.txt`:
 
 ```powershell
-Get-FileHash .\TintaFold_1.0.1_x64-setup.exe
+Get-FileHash .\TintaFold_1.1.0_x64-setup.exe
 ```
 
 Si tienes activado el Control inteligente de aplicaciones, Windows puede bloquear TintaFold sin darte opción. No te recomendamos desactivarlo solo por TintaFold.
@@ -28,9 +28,10 @@ Si tienes activado el Control inteligente de aplicaciones, Windows puede bloquea
 3. Ponle estado, prioridad, etiquetas o una nota.
 
 - **Varias a la vez:** selecciónalas con Ctrl o Mayús.
+- **Renombrar archivos:** en los detalles de una carpeta o en su clic derecho. Ves cada nombre nuevo antes de aceptar y puedes deshacer el último cambio. No cambia la extensión ni entra en subcarpetas.
 - **Volver atrás:** «Restaurar icono original» deja la carpeta como estaba antes de TintaFold.
 - **Quitar de la lista:** la carpeta recupera su icono original. Puedes deshacerlo durante 10 segundos.
-- **Tus archivos no se tocan.** Para el icono, Windows usa un archivo oculto (`desktop.ini`) dentro de la carpeta. Lo demás se guarda fuera de ella.
+- **Tus archivos no se tocan** salvo que uses «Renombrar archivos», que solo cambia sus nombres. Para el icono, Windows usa un archivo oculto (`desktop.ini`) dentro de la carpeta. Lo demás se guarda fuera de ella.
 - **Al cerrar la ventana**, TintaFold queda junto al reloj. Para salir del todo: clic derecho en su icono, «Salir». Se cambia en Ajustes.
 
 ### Copia de seguridad
@@ -63,13 +64,13 @@ Colors, icons, statuses, tags and notes for your Windows 11 folders. It is free,
 ### Install
 You need 64-bit Windows 11. Administrator rights are not required.
 
-- **Installer** (`TintaFold_1.0.1_x64-setup.exe`): recommended. Adds TintaFold to the right-click menu.
-- **Portable** (`TintaFold_1.0.1_x64-portable.zip`): extract the whole ZIP into a folder and open `tintafold.exe`. It changes nothing in Windows unless you turn that on in Settings.
+- **Installer** (`TintaFold_1.1.0_x64-setup.exe`): recommended. Adds TintaFold to the right-click menu.
+- **Portable** (`TintaFold_1.1.0_x64-portable.zip`): extract the whole ZIP into a folder and open `tintafold.exe`. It changes nothing in Windows unless you turn that on in Settings.
 
-**Windows may warn you when you open it**, because TintaFold has no digital signature. If you trust the file, choose "More info" and then "Run anyway". To check that nobody has changed it, compare its hash with the one published in `TintaFold_1.0.1_SHA256.txt`:
+**Windows may warn you when you open it**, because TintaFold has no digital signature. If you trust the file, choose "More info" and then "Run anyway". To check that nobody has changed it, compare its hash with the one published in `TintaFold_1.1.0_SHA256.txt`:
 
 ```powershell
-Get-FileHash .\TintaFold_1.0.1_x64-setup.exe
+Get-FileHash .\TintaFold_1.1.0_x64-setup.exe
 ```
 
 If Smart App Control is on, Windows may block TintaFold without giving you a choice. We do not recommend turning it off just for TintaFold.
@@ -80,9 +81,10 @@ If Smart App Control is on, Windows may block TintaFold without giving you a cho
 3. Give it a status, priority, tags or a note.
 
 - **Several at once:** select them with Ctrl or Shift.
+- **Rename files:** in a folder's details or its right-click menu. You see every new name before you accept, and you can undo the last change. It never changes the extension or goes into subfolders.
 - **Going back:** "Restore original icon" leaves the folder as it was before TintaFold.
 - **Remove from list:** the folder gets its original icon back. You can undo it for 10 seconds.
-- **Your files are not touched.** For the icon, Windows uses a hidden file (`desktop.ini`) inside the folder. Everything else is stored outside it.
+- **Your files are not touched** unless you use "Rename files", which only changes their names. For the icon, Windows uses a hidden file (`desktop.ini`) inside the folder. Everything else is stored outside it.
 - **When you close the window**, TintaFold stays next to the clock. To quit completely, right-click its icon and choose "Quit". You can change this in Settings.
 
 ### Backup
