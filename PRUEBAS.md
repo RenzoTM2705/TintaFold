@@ -7,7 +7,7 @@
 Son unos minutos y ayudan mucho: TintaFold solo se ha probado en una PC. Usa carpetas de prueba, no las importantes.
 
 **Descargar e instalar**
-1. Descarga `TintaFold_1.1.0_x64-setup.exe` de [Releases](https://github.com/RenzoTM2705/TintaFold/releases).
+1. Descarga `TintaFold_1.2.0_x64-setup.exe` de [Releases](https://github.com/RenzoTM2705/TintaFold/releases).
 2. Ábrelo. TintaFold no tiene firma digital, así que Windows puede avisar. Si confías en el archivo: «Más información», «Ejecutar de todas formas». Si Windows lo bloquea sin darte opción, **no desactives ninguna protección**: cuéntanoslo y termina aquí.
 
 **Probar**
@@ -37,7 +37,7 @@ Los avisos son públicos: revisa que las capturas no muestren nombres, rutas ni 
 It takes a few minutes and helps a lot: TintaFold has only been tested on one PC. Use test folders, not important ones.
 
 **Download and install**
-1. Download `TintaFold_1.1.0_x64-setup.exe` from [Releases](https://github.com/RenzoTM2705/TintaFold/releases).
+1. Download `TintaFold_1.2.0_x64-setup.exe` from [Releases](https://github.com/RenzoTM2705/TintaFold/releases).
 2. Open it. TintaFold has no digital signature, so Windows may warn you. If you trust the file: "More info", "Run anyway". If Windows blocks it without giving you a choice, **do not turn off any protection**: tell us and stop here.
 
 **Try it**
