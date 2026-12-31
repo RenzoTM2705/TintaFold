@@ -4,7 +4,7 @@
 
 ## Español
 
-Colores, iconos, estados, etiquetas y notas para tus carpetas de Windows 11. Es gratis, funciona sin conexión y todo queda en tu PC.
+Colores, iconos, estados, etiquetas y notas para tus carpetas de Windows 11. Es gratis, funciona sin conexión y todo queda en tu PC. Solo usa internet para avisarte de versiones nuevas, y se puede desactivar.
 
 **[Descargar TintaFold](https://github.com/RenzoTM2705/TintaFold/releases)** · Versión de prueba: [ayuda a probarla](PRUEBAS.md) o [cuenta un problema](https://github.com/RenzoTM2705/TintaFold/issues).
 
@@ -24,7 +24,7 @@ Si tienes activado el Control inteligente de aplicaciones, Windows puede bloquea
 
 ### Usar
 1. Pulsa «Añadir carpeta», o haz clic derecho en una carpeta, «Mostrar más opciones», TintaFold.
-2. Elige un color, un símbolo o tu propio icono (ICO o PNG). Se ve al momento en el Explorador.
+2. Elige un color, un símbolo o tu propio icono (ICO o PNG). Con «+» añades tus propios símbolos (PNG, SVG o ICO con fondo transparente). Se ve al momento en el Explorador.
 3. Ponle estado, prioridad, etiquetas o una nota.
 
 - **Varias a la vez:** selecciónalas con Ctrl o Mayús.
@@ -52,7 +52,7 @@ En Ajustes, «Guardar una copia» crea un archivo con tu lista, estados, etiquet
 - Para que el icono se vea en otra PC, activa antes «Guardar el icono dentro de cada carpeta».
 
 ### Actualizar
-- **Instalador:** abre el nuevo; conserva tus datos.
+- **Instalador:** TintaFold te avisa de cada versión nueva; pulsa «Actualizar». Desde la 1.3.0 o anteriores, descarga y abre el nuevo. Siempre conserva tus datos.
 - **Portable:** sal de TintaFold y sustituye `tintafold.exe`. No borres `portable.txt` ni la carpeta `data`.
 
 ### Quitar TintaFold
@@ -61,7 +61,7 @@ En Ajustes, «Guardar una copia» crea un archivo con tu lista, estados, etiquet
 
 ## English
 
-Colors, icons, statuses, tags and notes for your Windows 11 folders. It is free, works offline and keeps everything on your PC.
+Colors, icons, statuses, tags and notes for your Windows 11 folders. It is free, works offline and keeps everything on your PC. It only goes online to tell you about new versions, and you can turn that off.
 
 **[Download TintaFold](https://github.com/RenzoTM2705/TintaFold/releases)** · Test version: [help test it](PRUEBAS.md#english) or [report a problem](https://github.com/RenzoTM2705/TintaFold/issues).
 
@@ -81,7 +81,7 @@ If Smart App Control is on, Windows may block TintaFold without giving you a cho
 
 ### Use
 1. Click "Add folder", or right-click a folder, "Show more options", TintaFold.
-2. Choose a color, a symbol or your own icon (ICO or PNG). File Explorer shows it right away.
+2. Choose a color, a symbol or your own icon (ICO or PNG). Use “+” to add your own symbols (PNG, SVG or ICO with a transparent background). File Explorer shows it right away.
 3. Give it a status, priority, tags or a note.
 
 - **Several at once:** select them with Ctrl or Shift.
@@ -109,7 +109,7 @@ In Settings, "Save a backup" creates a file with your list, statuses, tags, note
 - For the icon to show on another PC, first turn on "Save the icon inside each folder".
 
 ### Update
-- **Installer:** open the new one; it keeps your data.
+- **Installer:** TintaFold tells you about each new version; press “Update”. From 1.3.0 or earlier, download and open the new one. It always keeps your data.
 - **Portable:** quit TintaFold and replace `tintafold.exe`. Do not delete `portable.txt` or the `data` folder.
 
 ### Remove TintaFold
